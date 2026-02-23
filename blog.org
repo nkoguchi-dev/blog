@@ -1,0 +1,27 @@
+#+title: Blog
+#+author: nkoguchi
+#+hugo_base_dir: .
+#+hugo_section: posts
+#+hugo_auto_set_lastmod: t
+#+options: author:nil
+
+* Posts
+** DONE Hello World                                            :hugo:emacs:
+CLOSED: [2026-02-23 Mon]
+:PROPERTIES:
+:EXPORT_FILE_NAME: hello-world
+:EXPORT_DATE: 2026-02-23
+:END:
+
+ox-hugo + Hugo + GitHub Pages でブログを始めました。
+
+Emacs の Org mode で記事を書いて、ox-hugo で Markdown にエクスポートし、
+Hugo でビルドして GitHub Pages にデプロイする構成です。
+
+*** 構成
+
+- エディタ: Emacs + Org mode
+- エクスポーター: ox-hugo
+- 静的サイトジェネレーター: Hugo + PaperMod テーマ
+- ホスティング: GitHub Pages
+- CI/CD: GitHub Actions

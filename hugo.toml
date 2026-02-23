@@ -1,0 +1,60 @@
+baseURL = 'https://nkoguchi-dev.github.io/blog/'
+languageCode = 'ja'
+defaultContentLanguage = 'ja'
+title = '耳順'
+theme = 'PaperMod'
+[pagination]
+pagerSize = 10
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[minify]
+disableXML = true
+minifyOutput = true
+
+[params]
+env = 'production'
+description = "耳順"
+author = 'yurinoki'
+defaultTheme = 'auto'
+ShowReadingTime = true
+ShowShareButtons = false
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowWordCount = false
+ShowRssButtonInSectionTermList = true
+UseHugoToc = true
+disableSpecial1stPost = false
+disableScrollToTop = false
+hidemeta = false
+hideSummary = false
+showtoc = true
+
+[params.homeInfoParams]
+Title = "いつか耳順わんとす"
+Content = "60歳くらいまでにはなんとか。"
+
+[[menu.main]]
+identifier = 'posts'
+name = 'Posts'
+url = '/posts/'
+weight = 10
+
+[[menu.main]]
+identifier = 'tags'
+name = 'Tags'
+url = '/tags/'
+weight = 20
+
+[[menu.main]]
+identifier = 'archives'
+name = 'Archives'
+url = '/archives/'
+weight = 30
+
+[outputs]
+home = ['HTML', 'RSS', 'JSON']
