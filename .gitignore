@@ -9,6 +9,9 @@ resources/_gen/
 .DS_Store
 Thumbs.db
 
+# Org-mode LaTeX image exports
+static/ltximg/
+
 # Editor
 *~
 \#*\#
