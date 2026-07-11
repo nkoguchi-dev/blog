@@ -7,6 +7,7 @@ draft = false
 +++
 
 `agentic-para-kb` という、Coding Agentが扱いやすいMarkdownナレッジベースのテンプレートを作りました。
+リポジトリはこちらです。 <https://github.com/nkoguchi-dev/agentic-para-kb>
 
 もともとのきっかけは、かなり厳しいセキュリティ要件に対応する業務が降ってきたことでした。
 正直、自分だけで普通に進めていたら、とても間に合わない量と期間でした。
